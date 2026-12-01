@@ -50,10 +50,11 @@
 ## Glossary and partners
 
 - [AI & Tech Glossary](https://tools.ycoproductions.com/glossary/): 29 answer-first definitions.
-- [Sponsor & Partner Media Kit](https://tools.ycoproductions.com/partners/): Verified positioning for Yaro on AI and Tech Trends (about 3,500 subscribers, three issues a week, about a four-minute read), plus this public tools hub.
+- [Sponsor & Partner Media Kit](https://tools.ycoproductions.com/partners/): Verified positioning for Yaro on AI and Tech Trends (about 3,500 subscribers, three issues a week, about a four-minute read). Launch Spotlight bundle: newsletter feature + 30-day pinned Featured Tool in the directory + cross-post on X, Instagram, Facebook and LinkedIn. Book on Passionfroot: https://www.passionfroot.me/yarocelis
 
 ## Related sites
 
 - [Yaro on AI and Tech Trends newsletter](https://ycoproductions.com)
 - [Subscribe](https://ycoproductions.com/subscribe)
-- [YCO Productions services](https://services.ycoproductions.com)
+- [YCO Productions services](https://services.ycoproductions.com): Fractional CTO and AI consulting; start with an AI Workflow Audit strategy call.
+- [Sponsor on Passionfroot](https://www.passionfroot.me/yarocelis)

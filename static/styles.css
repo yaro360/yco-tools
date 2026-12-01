@@ -428,3 +428,49 @@ button.copy:hover { border-color: var(--accent); color: var(--accent); }
 
 .site-header nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; }
 #results-count[data-empty="true"] { color: var(--accent); }
+
+/* Monetization funnels: consulting offer + sponsor spotlight */
+.offer {
+  background: var(--accent-soft);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 0.9rem;
+  padding: 1.5rem 1.5rem 1.3rem;
+  margin: 2.4rem 0;
+}
+.offer h2 { margin: 0.2rem 0 0.6rem; }
+.offer-list { padding-left: 1.1rem; margin: 0.8rem 0 1.2rem; }
+.offer-list li { margin: 0 0 0.4rem; }
+.offer .btn, .spotlight .btn, .hero-cta .btn.solid { background: var(--accent); color: #fff !important; }
+.btn.ghost, .btn.ghost-dark {
+  background: transparent;
+  color: var(--ink) !important;
+  border: 1px solid var(--line);
+}
+.offer .btn.ghost, .spotlight .btn.ghost { background: transparent; color: var(--ink) !important; }
+.cta .btn.ghost { color: var(--bg) !important; border-color: var(--bg); }
+.hero-cta { margin: 0 0 1rem; }
+.spotlight {
+  background: var(--card);
+  border: 1px solid var(--accent);
+  border-radius: 0.9rem;
+  padding: 1.4rem 1.4rem 1.2rem;
+  margin: 0 0 2rem;
+  box-shadow: var(--shadow);
+}
+.spotlight h2 { margin: 0.2rem 0 0.5rem; }
+.spotlight-head p:last-child { color: var(--muted); }
+.featured-example {
+  border: 1px dashed var(--accent);
+  background: var(--accent-soft);
+  margin: 1rem 0 1.1rem;
+}
+.featured-example .label {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 0.3rem;
+}
+@media (min-width: 560px) { .stats.stats-4 { grid-template-columns: 1fr 1fr; } }

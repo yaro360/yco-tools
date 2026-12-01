@@ -26,6 +26,19 @@ SUBSCRIBE_DIR = f"{NEWSLETTER}/subscribe?utm_source=tools&utm_medium=directory&u
 SUBSCRIBE_DAILY = f"{NEWSLETTER}/subscribe?utm_source=tools&utm_medium=daily&utm_campaign=hub"
 SUBSCRIBE_GLOSS = f"{NEWSLETTER}/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo"
 SERVICES = "https://services.ycoproductions.com"
+GO = "https://go.ycoproductions.com"
+PASSIONFROOT = "https://www.passionfroot.me/yarocelis"
+SOCIAL_CHANNELS = ["X", "Instagram", "Facebook", "LinkedIn"]
+
+
+def go_services(medium: str, campaign: str = "ai-workflow-audit") -> str:
+    return f"{GO}/services/?utm_source=tools&utm_medium={medium}&utm_campaign={campaign}"
+
+
+def go_sponsor(medium: str, campaign: str = "launch-spotlight") -> str:
+    return f"{GO}/sponsor/?utm_source=tools&utm_medium={medium}&utm_campaign={campaign}"
+
+
 ORG_ID = "https://ycoproductions.com/#organization"
 PERSON_ID = "https://ycoproductions.com/#yaro-celis"
 SITE_ID = f"{SITE}/#website"
@@ -198,6 +211,51 @@ def cta(title: str, text: str, href: str, label: str, extra_href=None, extra_lab
       </section>"""
 
 
+def work_with_yaro(medium: str, hid: str, lead: str = "Want us to audit your stack and build these workflows for your team?") -> str:
+    """Consulting funnel block: AI Workflow Audit leading into Fractional CTO support."""
+    return f"""      <section class="offer" aria-labelledby="{escape(hid)}">
+        <p class="eyebrow">Work with Yaro · YCO Productions</p>
+        <h2 id="{escape(hid)}">{escape(lead)}</h2>
+        <p>Start with an <strong>AI Workflow Audit</strong>: a strategy call with Yaro Celis, Fractional CTO and AI consultant with 12+ years in technology, AI, and systems design. We map where AI fits in your business, then design and build the workflows with you.</p>
+        <ul class="offer-list">
+          <li><strong>Stack &amp; vendor review</strong> — architecture review, vendor and tool selection, roadmap prioritization.</li>
+          <li><strong>Workflow automation &amp; AI agents</strong> — LLM integration (GPT, Claude, Gemini), agents, and API-driven AI features.</li>
+          <li><strong>Team enablement</strong> — AI upskilling, prompt libraries, tool onboarding and docs.</li>
+          <li><strong>Ongoing Fractional CTO</strong> — advisory or project-based work once the first workflows ship.</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn" href="{escape(go_services(medium))}">Book a strategy call →</a>
+          <a class="btn ghost" href="mailto:scale@ycoproductions.com?subject=AI%20Workflow%20Audit">Email scale@ycoproductions.com</a>
+        </div>
+        <p class="note">Fractional CTO roles, advisory, and project-based work. Details at services.ycoproductions.com.</p>
+      </section>"""
+
+
+def sponsor_band(n_dir: int, medium: str = "directory") -> str:
+    """Featured Tool / Sponsor Spotlight band for the directory (open slot, no fabricated sponsor)."""
+    return f"""      <section class="spotlight" aria-labelledby="spotlight-title">
+        <div class="spotlight-head">
+          <p class="eyebrow">Featured Tool · Sponsor Spotlight</p>
+          <h2 id="spotlight-title">Put your AI tool at the top of {n_dir:,}+ curated tools</h2>
+          <p>Featured placements are pinned here for 30 days, clearly labeled as sponsored, and bundled with a newsletter feature in <em>Yaro on AI and Tech Trends</em> (~3,500 subscribers) plus a cross-post on {", ".join(SOCIAL_CHANNELS[:-1])} &amp; {SOCIAL_CHANNELS[-1]}.</p>
+        </div>
+        <article class="item-card featured-example" aria-label="Example of a featured placement">
+          <p class="label">Featured · Sponsored · Example placement</p>
+          <h3>Your AI tool here</h3>
+          <p>One-line pitch, who it is for, and a tracked link. This 30-day spotlight slot is open.</p>
+          <div class="meta-row">
+            <span class="badge cat">Featured Tool</span>
+            <span class="badge">Pinned 30 days</span>
+            <span class="badge">Newsletter + 4 socials</span>
+          </div>
+        </article>
+        <div class="btn-row">
+          <a class="btn" href="{escape(go_sponsor(medium))}">Feature your tool (30-day Spotlight) →</a>
+          <a class="btn ghost" href="/partners/">See the media kit</a>
+        </div>
+      </section>"""
+
+
 def render_faqs(faqs: list[dict], hid: str) -> str:
     blocks = []
     for faq in faqs:
@@ -278,7 +336,7 @@ def build_home(catalog: dict) -> str:
         <a class="pillar" href="/partners/">
           <p class="label">05</p>
           <h2>Partners &amp; Media Kit</h2>
-          <p>Honest list size, starter rates, and how this tools hub adds distribution around the newsletter.</p>
+          <p>Sponsor the newsletter or pin your tool as a 30-day Featured Tool, booked on Passionfroot.</p>
         </a>
       </div>"""
 
@@ -351,6 +409,7 @@ def build_home(catalog: dict) -> str:
         <div data-empty class="zero-state" hidden>No prompts in this category.</div>
 {chr(10).join(prompt_cards)}
       </section>
+{work_with_yaro("starter-kit", "work-with-yaro")}
       <section aria-labelledby="stack">
         <h2 id="stack">Practical AI stack blueprint</h2>
         <p class="section-intro">You do not need a large platform to start. You need a place to work, a review loop, and the habit of watching what is actually launching.</p>
@@ -358,7 +417,7 @@ def build_home(catalog: dict) -> str:
 {chr(10).join(stack)}
         </div>
       </section>
-{cta("Keep going with the newsletter", "This kit is the starting point. The newsletter is where new workflows, tool notes, and tech-trend analysis show up each week. Subscribe once — there is no second list.", SUBSCRIBE_KIT, "Subscribe free", SERVICES, "See AI services", "subscribe-again")}
+{cta("Keep going with the newsletter", "This kit is the starting point. The newsletter is where new workflows, tool notes, and tech-trend analysis show up each week. Subscribe once — there is no second list.", SUBSCRIBE_KIT, "Subscribe free", go_services("starter-kit-footer"), "Book an AI Workflow Audit", "subscribe-again")}
 {render_faqs(kit.FAQS, "faq")}
     </main>
 """
@@ -386,6 +445,7 @@ def build_directory(catalog: dict) -> str:
         <h1>AI Tools &amp; GitHub of the Day</h1>
         <p class="lede">A single, searchable catalog of the tools, repositories, Product Hunt launches, research papers, and highlights curated for <em>Yaro on AI and Tech Trends</em>.</p>
       </section>
+{sponsor_band(counts["directory_total"])}
       <section class="quick-answer" aria-labelledby="dir-qa">
         <h2 id="dir-qa">Quick answer</h2>
         <p>This directory currently lists {counts["directory_total"]:,} unique links: {counts["daily_unique"]:,} from daily social roundups ({fmt_date(counts["first_day"])}–{fmt_date(counts["last_day"])}) and items from the YCO AI Tools catalog, deduplicated by URL. Every link appeared in those source files. Nothing here is invented for this page.</p>
@@ -465,6 +525,7 @@ def build_daily_index(catalog: dict) -> str:
       <ol class="day-list">
 {chr(10).join(rows)}
       </ol>
+{work_with_yaro("daily-hub", "daily-work", "Seen a tool here you want working inside your business?")}
 {cta("Get the next day’s list in your inbox", "The archive stays here. New context and field notes go out three times a week in Yaro on AI and Tech Trends.", SUBSCRIBE_DAILY, "Subscribe to the newsletter", hid="daily-cta")}
     </main>
 """
@@ -510,6 +571,7 @@ def build_daily_page(day: dict, prev_date: str | None, next_date: str | None) ->
       </section>
 {chr(10).join(sections)}
       <nav class="pager" aria-label="Adjacent days">{prev_link}{next_link}</nav>
+{work_with_yaro("daily-page", "day-work", "Want help turning today’s tools into a working workflow?")}
 {cta("Follow tomorrow’s list in the newsletter", "These pages keep the public archive. The newsletter is where the commentary lives, three times a week.", SUBSCRIBE_DAILY, "Subscribe to Yaro on AI and Tech Trends", hid="day-cta")}
     </main>
 """
@@ -645,53 +707,111 @@ def build_glossary() -> str:
 
 def build_partners(catalog: dict) -> str:
     counts = catalog["counts"]
+    n_dir = counts["directory_total"]
+    n_days = catalog["day_count"]
+    book = go_sponsor("partners", "media-kit")
+    faqs = [
+        {"q": "How do I book a sponsorship or Featured Tool spotlight?",
+         "a": "Book on Passionfroot at passionfroot.me/yarocelis: pick a package and dates, confirm, pay the invoice, and share your creative assets and copy. Then the placement goes live."},
+        {"q": "How many subscribers does Yaro on AI and Tech Trends have?",
+         "a": "About 3,500 newsletter subscribers: founders, operators, and tech leaders. Three issues a week, each about a four-minute read."},
+        {"q": "What is the 30-day Featured Tool pin?",
+         "a": f"Your tool is pinned in a clearly labeled Featured slot at the top of the tools.ycoproductions.com directory ({n_dir:,}+ curated AI tools, GitHub repos, launches, and papers) for 30 days, alongside your newsletter placement."},
+        {"q": "Which social channels are included in the cross-post?",
+         "a": "X, Instagram, Facebook, and LinkedIn, where the daily AI roundups are already published."},
+    ]
+    packages = [
+        ("Launch Spotlight", "AI Tool of the Day (3x)", "$440",
+         "Your app featured at the top of the newsletter’s AI Tools section in three issues, plus a 30-day pinned Featured Tool slot in the directory and a cross-post on X, Instagram, Facebook &amp; LinkedIn."),
+        ("Monthly Spotlight", "AI Tool of the Day (12x)", "$1,197",
+         "Twelve AI Tools features across a month, a 30-day pinned Featured Tool slot, and cross-posts on all four social channels."),
+        ("Exclusive Week", "Exclusive Sponsor (3x)", "$1,050",
+         "The only sponsor for a week: top placement with logo, link, and description, a longer mid-issue feature, social mentions, and the 30-day directory pin."),
+        ("Exclusive Month", "Exclusive Sponsor (12x)", "$3,000",
+         "The only sponsor across twelve issues, with social shout-outs and the directory pin kept live for the month."),
+    ]
+    cards = "\n".join(
+        f"""          <article class="card">
+            <p class="label">{escape(name)} · {escape(pkg)}</p>
+            <p class="price">{escape(price)}</p>
+            <p>{text}</p>
+          </article>"""
+        for name, pkg, price, text in packages
+    )
     body = f"""    <main class="content">
       <section class="hero">
         <p class="eyebrow">Media kit</p>
         <h1>Sponsor &amp; Partner Media Kit</h1>
-        <p class="lede">Straightforward numbers and a starter rate card for brands, newsletters, and operators who want to reach the readers of Yaro on AI and Tech Trends — plus distribution through this public tools hub.</p>
-        <p class="byline">Yaro Celis · YCO Productions</p>
+        <p class="lede">Put your AI tool in front of founders, operators, and tech leaders: a feature in <em>Yaro on AI and Tech Trends</em>, a 30-day pinned Featured Tool slot in a {n_dir:,}-item directory, and a cross-post on X, Instagram, Facebook &amp; LinkedIn.</p>
+        <div class="btn-row hero-cta">
+          <a class="btn solid" href="{escape(book)}">Book on Passionfroot →</a>
+          <a class="btn ghost-dark" href="mailto:scale@ycoproductions.com?subject=Launch%20Spotlight">Email scale@ycoproductions.com</a>
+        </div>
+        <p class="byline">Yaro Celis · YCO Productions · Booking, invoicing, and creative hand-off run through Passionfroot.</p>
       </section>
       <section class="quick-answer" aria-labelledby="at-a-glance">
         <h2 id="at-a-glance">At a glance</h2>
-        <p>Yaro on AI and Tech Trends is an independent newsletter on practical AI and tech trends for founders, operators, and tech leaders. It publishes three issues a week, each written to be read in about four minutes. The list is about 3,500 subscribers. These are current, verified figures — not a projection and not a lifetime or social-following number.</p>
+        <p>Yaro on AI and Tech Trends is an independent newsletter on practical AI and tech trends for founders, operators, and tech leaders. It publishes three issues a week, each written to be read in about four minutes. The list is about 3,500 subscribers. That is the current verified figure, not a projection or a social-following number.</p>
       </section>
       <section aria-labelledby="audience">
-        <h2 id="audience">Audience, cadence, and this tools hub</h2>
-        <div class="stats">
-          <div class="stat"><b>~3,500</b><span>newsletter subscribers</span></div>
-          <div class="stat"><b>3 issues / week</b><span>about a 4-minute read</span></div>
-          <div class="stat"><b>Founders &amp; operators</b><span>plus tech leaders evaluating AI</span></div>
+        <h2 id="audience">Live hub stats</h2>
+        <div class="stats stats-4">
+          <div class="stat"><b>~3,500</b><span>newsletter subscribers · 3 issues / week</span></div>
+          <div class="stat"><b>{n_dir:,}+</b><span>curated AI tools, repos, launches &amp; papers in the directory</span></div>
+          <div class="stat"><b>{n_days}</b><span>daily indexable roundup pages, and counting</span></div>
+          <div class="stat"><b>4 social channels</b><span>X, Instagram, Facebook &amp; LinkedIn</span></div>
         </div>
-        <p>Alongside the newsletter, <a href="{SITE}/">tools.ycoproductions.com</a> now hosts the Starter Kit, a searchable directory of {counts["directory_total"]:,} curated tools, repos, launches, and papers, {catalog["day_count"]} daily roundup pages, and a {glossary_mod.TERM_COUNT}-term glossary. Partners can be considered for mentions in the newsletter and, where it is a natural fit, for context in this public hub.</p>
+        <p>Every daily roundup gets a permanent page on <a href="{SITE}/daily/">tools.ycoproductions.com/daily/</a> and every link lands in the searchable <a href="{SITE}/directory/">directory</a>, so a placement keeps working after the issue is sent.</p>
+      </section>
+      <section aria-labelledby="bundle">
+        <h2 id="bundle">The Launch Spotlight bundle</h2>
+        <p class="section-intro">One booking, three surfaces:</p>
+        <ol class="checklist">
+          <li><h3>Newsletter feature</h3><p>Your tool at the top of the AI Tools section (or the top sponsor slot) in <em>Yaro on AI and Tech Trends</em>, sent to about 3,500 subscribers.</p></li>
+          <li><h3>30-day pinned Featured Tool</h3><p>A clearly labeled Featured slot at the top of the {n_dir:,}-item <a href="/directory/">AI Tools &amp; GitHub directory</a> for 30 days.</p></li>
+          <li><h3>Cross-post on 4 social channels</h3><p>A mention in the daily roundup posts on X, Instagram, Facebook &amp; LinkedIn.</p></li>
+        </ol>
       </section>
       <section aria-labelledby="rates">
-        <h2 id="rates">Starter sponsorship options</h2>
-        <p class="section-intro">This is a starter rate card for a focused list. Prices are a starting point for a first placement, not a long-term guarantee, and they can be adjusted for scope, timing, and fit.</p>
+        <h2 id="rates">Packages</h2>
+        <p class="section-intro">Prices are the current Passionfroot rates. The directory pin and social cross-post are included with these packages. Single-issue options (Top of the World $197, AI Tool of the Day $180, Mentions $50) are also on Passionfroot.</p>
         <div class="rate-grid">
-          <article class="card">
-            <p class="label">Primary mention</p>
-            <p class="price">$150–$300</p>
-            <p>A lead sponsor mention in one issue, written in the newsletter’s voice, with a clear offer and a link. Best when you have a specific product, event, or lead magnet for founders and operators.</p>
-          </article>
-          <article class="card">
-            <p class="label">Secondary mention</p>
-            <p class="price">$75–$125</p>
-            <p>A shorter mention in one issue — useful for a launch note, a resource, or a lighter partnership. The item is still reviewed for reader fit before it runs.</p>
-          </article>
+{cards}
         </div>
-        <p class="note">Rates are labeled as a starter rate card on purpose. They reflect a list of about 3,500 engaged subscribers, not a large-media package.</p>
+        <p class="note">Every placement is reviewed for reader fit before it runs and is labeled as sponsored.</p>
+      </section>
+      <section aria-labelledby="how">
+        <h2 id="how">How booking works</h2>
+        <ol>
+          <li>Pick a package and dates on Passionfroot.</li>
+          <li>Get a booking confirmation, then an invoice.</li>
+          <li>Share your creative assets and copy.</li>
+          <li>The newsletter feature, directory pin, and cross-posts go live.</li>
+        </ol>
       </section>
       <section aria-labelledby="swaps">
         <h2 id="swaps">Newsletter recommendation swaps</h2>
-        <p>Yaro also considers recommendation swaps with complementary newsletters — especially independent writers covering AI, operations, software, or founder practice. A swap is a good fit when the audiences overlap and both lists can stand behind the recommendation. Swaps are discussed case by case; they are not sold as a paid add-on on this card.</p>
+        <p>Yaro also considers recommendation swaps with complementary newsletters, especially independent writers covering AI, operations, software, or founder practice. Swaps are discussed case by case by email.</p>
       </section>
-{cta("Book a placement or a conversation", "To discuss a sponsorship, a swap, or a services engagement, start at the YCO Productions services site or write directly. Please include your timeline, the offer, and why it is a fit for this audience.", SERVICES, "Visit services.ycoproductions.com", "mailto:scale@ycoproductions.com", "Email scale@ycoproductions.com", "book")}
+{cta("Book your Launch Spotlight", "Booking, invoicing, and creative hand-off run through Passionfroot. For custom bundles, swaps, or questions, write directly.", book, "Book on Passionfroot →", "mailto:scale@ycoproductions.com", "Email scale@ycoproductions.com", "book")}
+{work_with_yaro("partners", "partners-work", "Need more than a placement? Work with Yaro on your AI stack.")}
+{render_faqs(faqs, "partners-faq")}
     </main>
 """
-    title = "Sponsor & Partner Media Kit | Yaro on AI and Tech Trends"
-    desc = "Sponsor and partner media kit for Yaro on AI and Tech Trends: about 3,500 subscribers, three issues a week, starter rates, and the public tools.ycoproductions.com hub."
-    return page(title, desc, f"{SITE}/partners/", body, "partners")
+    extra = [
+        faq_schema(faqs, f"{SITE}/partners/#faq"),
+        {
+            "@type": "WebPage",
+            "@id": f"{SITE}/partners/#webpage",
+            "url": f"{SITE}/partners/",
+            "name": "Sponsor & Partner Media Kit",
+            "isPartOf": {"@id": SITE_ID},
+            "significantLink": [PASSIONFROOT, f"{GO}/sponsor/"],
+        },
+    ]
+    title = "Sponsor & Feature Your AI Tool | Yaro on AI and Tech Trends Media Kit"
+    desc = f"Sponsor Yaro on AI and Tech Trends (about 3,500 subscribers) and pin your AI tool for 30 days in a {n_dir:,}-item directory, with cross-posts on X, Instagram, Facebook and LinkedIn. Book on Passionfroot."
+    return page(title, desc, f"{SITE}/partners/", body, "partners", extra)
 
 
 def build_sitemap(urls: list[tuple[str, str]]) -> str:
@@ -738,13 +858,14 @@ def build_llms(catalog: dict) -> str:
 ## Glossary and partners
 
 - [AI & Tech Glossary]({SITE}/glossary/): {glossary_mod.TERM_COUNT} answer-first definitions.
-- [Sponsor & Partner Media Kit]({SITE}/partners/): Verified positioning for Yaro on AI and Tech Trends (about 3,500 subscribers, three issues a week, about a four-minute read), plus this public tools hub.
+- [Sponsor & Partner Media Kit]({SITE}/partners/): Verified positioning for Yaro on AI and Tech Trends (about 3,500 subscribers, three issues a week, about a four-minute read). Launch Spotlight bundle: newsletter feature + 30-day pinned Featured Tool in the directory + cross-post on X, Instagram, Facebook and LinkedIn. Book on Passionfroot: {PASSIONFROOT}
 
 ## Related sites
 
 - [Yaro on AI and Tech Trends newsletter]({NEWSLETTER})
 - [Subscribe]({NEWSLETTER}/subscribe)
-- [YCO Productions services]({SERVICES})
+- [YCO Productions services]({SERVICES}): Fractional CTO and AI consulting; start with an AI Workflow Audit strategy call.
+- [Sponsor on Passionfroot]({PASSIONFROOT})
 """
 
 
