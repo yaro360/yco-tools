@@ -1,0 +1,17 @@
+# Yaro on AI and Tech Trends — Tools
+
+> Host: tools.ycoproductions.com
+>
+> Practical resources from Yaro Celis and YCO Productions for founders, operators, and tech leaders. This site hosts a free starter kit, a partner media kit, and an AI glossary. The newsletter itself lives at https://ycoproductions.com. Consulting and fractional CTO services live at https://services.ycoproductions.com.
+
+## Pages
+
+- [Agentic Workflow Starter Kit & Founder AI Readiness Checklist](https://tools.ycoproductions.com/): A 10-point readiness checklist and five copy-paste operator prompts. Subscribe via the newsletter; there is no separate email list.
+- [Sponsor & Partner Media Kit](https://tools.ycoproductions.com/partners/): Verified positioning for Yaro on AI and Tech Trends (about 3,500 subscribers, three issues a week, about a four-minute read) plus a starter sponsorship rate card and recommendation-swap notes.
+- [AI & Agentic Workflows Glossary](https://tools.ycoproductions.com/glossary/): Answer-first explainers of Agentic Workflows, Vibe Coding, Answer Engine Optimization (AEO), Model Context Protocol (MCP), Fractional CTO for AI Adoption, and AI Readiness Audit.
+
+## Related sites
+
+- [Yaro on AI and Tech Trends newsletter](https://ycoproductions.com)
+- [Subscribe](https://ycoproductions.com/subscribe)
+- [YCO Productions services](https://services.ycoproductions.com)
