@@ -1,13 +1,15 @@
 # tools.ycoproductions.com
 
-Static site for the **Agentic Workflow Starter Kit**, partner media kit, and AI glossary that support *Yaro on AI and Tech Trends*.
+Static site for **Yaro on AI and Tech Trends**: starter kit, curated directory, daily social-content archive, glossary, and partner media kit.
 
-The newsletter itself stays on Substack at `ycoproductions.com`. This repo does not change that site.
+Regenerate after new social-notes or AItools updates:
+
+```
+python3 build.py
+```
+
+The generator reads `/workspace/social-notes/posts/` and, when present, the YCO `AItools` catalog. It never invents URLs.
 
 GitHub Pages custom domain: `tools.ycoproductions.com`
 
-GoDaddy DNS (do not change the apex or `www` Substack records):
-
-```
-CNAME  tools  yaro360.github.io
-```
+Current generated counts are in `data/counts.json`.

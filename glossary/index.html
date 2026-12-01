@@ -3,19 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI & Agentic Workflows Glossary | Yaro on AI and Tech Trends</title>
-  <meta name="description" content="Answer-first definitions of agentic workflows, vibe coding, AEO, MCP, fractional CTO for AI adoption, and AI readiness audits, from Yaro Celis.">
+  <title>AI &amp; Tech Glossary | Yaro on AI and Tech Trends</title>
+  <meta name="description" content="Answer-first definitions of 29 AI and tech terms, including agentic workflows, AEO, MCP, vibe coding, and fractional CTO practice, from Yaro Celis.">
   <meta name="author" content="Yaro Celis">
   <link rel="canonical" href="https://tools.ycoproductions.com/glossary/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Yaro on AI and Tech Trends">
-  <meta property="og:title" content="AI & Agentic Workflows Glossary | Yaro on AI and Tech Trends">
-  <meta property="og:description" content="Answer-first definitions of agentic workflows, vibe coding, AEO, MCP, fractional CTO for AI adoption, and AI readiness audits, from Yaro Celis.">
+  <meta property="og:title" content="AI &amp; Tech Glossary | Yaro on AI and Tech Trends">
+  <meta property="og:description" content="Answer-first definitions of 29 AI and tech terms, including agentic workflows, AEO, MCP, vibe coding, and fractional CTO practice, from Yaro Celis.">
   <meta property="og:url" content="https://tools.ycoproductions.com/glossary/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="AI & Agentic Workflows Glossary | Yaro on AI and Tech Trends">
-  <meta name="twitter:description" content="Answer-first definitions of agentic workflows, vibe coding, AEO, MCP, fractional CTO for AI adoption, and AI readiness audits, from Yaro Celis.">
+  <meta name="twitter:title" content="AI &amp; Tech Glossary | Yaro on AI and Tech Trends">
+  <meta name="twitter:description" content="Answer-first definitions of 29 AI and tech terms, including agentic workflows, AEO, MCP, vibe coding, and fractional CTO practice, from Yaro Celis.">
   <meta name="twitter:site" content="@yaro360">
   <link rel="stylesheet" href="/styles.css">
   <script type="application/ld+json">
@@ -61,6 +61,217 @@
         "@id": "https://ycoproductions.com/#yaro-celis"
       },
       "inLanguage": "en-US"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://tools.ycoproductions.com/glossary/#terms",
+      "name": "AI & Agentic Workflows Glossary",
+      "url": "https://tools.ycoproductions.com/glossary/",
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#agentic-workflows",
+          "name": "Agentic Workflows",
+          "description": "An agentic workflow is a repeatable process in which an AI system can plan, use tools, and move a task forward under rules a human has set. Unlike a one-off chatbot answer, it has a goal, inputs, checkpoints, and an owner who is accountable for the result.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#ai-agent",
+          "name": "AI Agent",
+          "description": "An AI agent is a system that can decide on next steps and call tools or APIs in order to pursue a goal, rather than only returning a single reply. The quality of the agent depends as much on the tools, permissions, and review loop around it as on the model itself.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#multi-agent-system",
+          "name": "Multi-Agent System",
+          "description": "A multi-agent system splits work across more than one AI agent, each with a role such as researcher, implementer, or reviewer. Coordination and handoffs become part of the design, which can help — or can multiply errors if no one owns the final result.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#human-in-the-loop",
+          "name": "Human-in-the-Loop",
+          "description": "Human-in-the-loop means a person must approve, correct, or stop work at defined checkpoints before the result is final. It is a control in the workflow, not a vague promise that “someone is watching.”",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#tool-use",
+          "name": "Tool Use / Function Calling",
+          "description": "Tool use, sometimes called function calling, is how a model asks to run a specific action — search, query a database, open a ticket — instead of only writing text. The tool’s result is then fed back so the model can continue the task.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#autonomous-agents",
+          "name": "Autonomous Agents",
+          "description": "An autonomous agent is designed to keep going for multiple steps without a person prompting each one. Autonomy is a spectrum: more independence can save time, and it can also let a bad action travel farther before anyone notices.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#large-language-model",
+          "name": "Large Language Model (LLM)",
+          "description": "A large language model is a machine-learning model trained on large amounts of text so it can predict and generate language, code, and other sequences. It does not automatically know your business, and it does not guarantee that a statement is true.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#context-window",
+          "name": "Context Window",
+          "description": "The context window is the amount of text, code, and tool output a model can consider at once. When the window is full, older material is dropped or compressed, which can make the model “forget” earlier instructions.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#rag",
+          "name": "Retrieval-Augmented Generation (RAG)",
+          "description": "Retrieval-augmented generation fetches relevant documents or records and passes them to the model before it answers. The aim is to ground the response in sources you control, rather than relying only on what the model memorized in training.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#hallucination",
+          "name": "Hallucination",
+          "description": "In this context, a hallucination is a confident model output that is not supported by the source material or by the real world — a fake citation, an invented API, or a date that never happened. It is a predictable failure mode, not a rare glitch.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#prompt-engineering",
+          "name": "Prompt Engineering",
+          "description": "Prompt engineering is the craft of giving a model clear goals, constraints, examples, and output formats so it does a specific job more reliably. It is most useful when it is written down and tested, not improvised in a one-off chat.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#fine-tuning",
+          "name": "Fine-tuning",
+          "description": "Fine-tuning continues training a model on a narrower set of examples so it better matches a style, domain, or task. It is more expensive and less reversible than prompting or retrieval, and it will not fix missing or messy source data by itself.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#reasoning-models",
+          "name": "Reasoning Models",
+          "description": "Reasoning models are trained or configured to spend more compute on intermediate steps before answering, which can help on multi-step problems. They still need tools, data, and review, and they can still be wrong — just more verbosely.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#mcp",
+          "name": "Model Context Protocol (MCP)",
+          "description": "The Model Context Protocol is an open standard for connecting AI applications to tools and data sources through a shared interface. It reduces the need for a custom integration every time a team adds a model, an assistant, or a business system.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#vibe-coding",
+          "name": "Vibe Coding",
+          "description": "Vibe coding is the practice of building software by describing intent to an AI coding assistant and steering the result, rather than writing every line by hand. It can speed up prototypes, but the human still has to review architecture, security, and whether the code actually solves the problem.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#evals",
+          "name": "Evals / Evaluation Harness",
+          "description": "An eval, or evaluation harness, is a repeatable set of tests that score how well a prompt, agent, or model does on real tasks. It can include exact-match checks, human judgments, or safety tests, and it should be rerun when you change the system.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#guardrails",
+          "name": "Guardrails",
+          "description": "Guardrails are the rules and technical checks that limit what an AI system may say or do — from blocking secrets in prompts to requiring approval before a write action. They complement, but do not replace, a named human owner.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#vector-database",
+          "name": "Vector Database",
+          "description": "A vector database stores embeddings — numerical representations of text, images, or other data — so a system can retrieve items by meaning rather than by exact keywords. It is a common building block for RAG and semantic search.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#ai-orchestration",
+          "name": "AI Orchestration",
+          "description": "AI orchestration is the layer that sequences prompts, tools, retrieval, and human steps into a reliable workflow. It can be a simple script or a more formal graph, but someone still has to define the path and the failure cases.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#aeo",
+          "name": "Answer Engine Optimization (AEO)",
+          "description": "Answer engine optimization is the work of making a page easy for AI assistants and answer engines to understand, quote, and cite. It favors clear definitions, structured markup, and pages that can stand alone as an answer, in addition to ranking in traditional search.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#json-ld",
+          "name": "Structured Data / JSON-LD",
+          "description": "JSON-LD is a way to add machine-readable structured data to a page, describing things like an organization, a person, a FAQ, or a defined term. Search engines and some answer engines use it as a hint, not as a guarantee of ranking.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#llms-txt",
+          "name": "llms.txt",
+          "description": "llms.txt is a plain-text file, usually at the site root, that summarizes a site for language models and points them to the most useful pages. It is a courtesy map, similar in spirit to robots.txt, not a ranking switch.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#canonical-url",
+          "name": "Canonical URL",
+          "description": "A canonical URL is the preferred address for a piece of content, used to tell search engines which page to treat as the original when the same work could appear at more than one path. It is set in page metadata and should match the page you actually want indexed.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#fractional-cto",
+          "name": "Fractional CTO for AI Adoption",
+          "description": "A fractional CTO for AI adoption is a senior technical leader who works with a company part-time to decide what to build, buy, or skip as it introduces AI. The role is about judgment, architecture, and risk, not about running one-off prompt workshops.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#ai-readiness-audit",
+          "name": "AI Readiness Audit",
+          "description": "An AI readiness audit is a structured review of whether a company can adopt AI on a real process without creating hidden risk. It looks at the workflow, the data, the tools, the review loop, and the team’s ability to supervise the output.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#shadow-ai",
+          "name": "Shadow AI",
+          "description": "Shadow AI is the unsanctioned use of AI tools by employees, often because official options are missing, slow, or unclear. It can uncover real demand, and it can also leak data or create inconsistent customer answers.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#build-vs-buy",
+          "name": "Build vs. Buy for AI",
+          "description": "Build vs. buy for AI is the decision to create a capability in-house, purchase a product, or wait. The right call depends on how unique the workflow is, where the data must live, and whether you can staff the maintenance, not on how impressive a demo looks.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#ai-governance",
+          "name": "AI Governance",
+          "description": "AI governance is the set of policies, owners, and reviews that decide how a company may use AI — including data rules, approval paths, and what happens after an incident. It should be light enough to follow and specific enough to enforce.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://tools.ycoproductions.com/glossary/#ai-operating-cadence",
+          "name": "AI Operating Cadence",
+          "description": "An AI operating cadence is a regular rhythm for reviewing what AI systems are doing: weekly operator briefs, eval reruns, and a short look at new tools or incidents. It turns AI from a one-time project into an ongoing practice.",
+          "inDefinedTermSet": "https://tools.ycoproductions.com/glossary/#terms"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -123,86 +334,389 @@
           <span class="wordmark-title">AI and Tech Trends</span>
         </a>
         <nav aria-label="Primary">
-          <a href="/">Starter Kit</a>
-          <a href="/partners/">Partners</a>
-          <a href="/glossary/">Glossary</a>
-          <a href="https://ycoproductions.com">Newsletter</a>
-          <a href="https://services.ycoproductions.com">Services</a>
+          <a href="/">Starter Kit</a><a href="/directory/">Directory</a><a href="/daily/">Daily</a><a href="/glossary/" aria-current="page">Glossary</a><a href="/partners/">Partners</a><a href="https://ycoproductions.com">Newsletter</a><a href="https://services.ycoproductions.com">Services</a>
         </nav>
       </div>
     </header>
-    <main class="content">
+    <main class="content" data-filterable>
       <section class="hero">
         <p class="eyebrow">AEO citation hub</p>
-        <h1>AI &amp; Agentic Workflows Glossary</h1>
-        <p class="lede">Short, answer-first explanations of the terms founders and operators actually meet when they start putting AI to work.</p>
-        <p class="byline">By Yaro Celis · Yaro on AI and Tech Trends</p>
+        <h1>AI &amp; Tech Glossary</h1>
+        <p class="lede">29 short, answer-first explanations of the terms founders and operators meet when they start putting AI to work.</p>
       </section>
-
       <section class="quick-answer" aria-labelledby="how-to-use">
         <h2 id="how-to-use">How to use this glossary</h2>
-        <p>Each entry starts with a two-sentence definition, then a practical takeaway. For the checklist and copy-paste prompts that put these ideas to work, see the <a href="/">Agentic Workflow Starter Kit</a>. To follow new examples each week, <a href="https://ycoproductions.com/subscribe?utm_source=tools&amp;utm_medium=glossary&amp;utm_campaign=aeo">subscribe to Yaro on AI and Tech Trends</a>.</p>
+        <p>Each entry starts with a two-sentence definition, then a practical takeaway and links to related terms. For the checklist and prompts, see the <a href="/">Starter Kit</a>. To browse real tools and papers, open the <a href="/directory/">directory</a>.</p>
       </section>
-      <article class="glossary-entry" id="agentic-workflows">
+      <div class="search-row">
+        <input type="search" data-search placeholder="Search glossary terms" autocomplete="off">
+      </div>
+      <div class="filters" role="group" aria-label="Glossary categories">
+          <button type="button" data-filter="all" class="is-active" aria-pressed="true">All</button>
+          <button type="button" data-filter="agentic" aria-pressed="false">Agentic Systems</button>
+          <button type="button" data-filter="llms" aria-pressed="false">LLMs &amp; Models</button>
+          <button type="button" data-filter="engineering" aria-pressed="false">AI Engineering &amp; Protocols</button>
+          <button type="button" data-filter="search" aria-pressed="false">Search &amp; AEO</button>
+          <button type="button" data-filter="business" aria-pressed="false">Business &amp; Fractional CTO Strategy</button>
+      </div>
+      <nav class="alpha" aria-label="Alphabetical">
+          <a href="#letter-A">A</a>
+          <a href="#letter-B">B</a>
+          <a href="#letter-C">C</a>
+          <a href="#letter-E">E</a>
+          <a href="#letter-F">F</a>
+          <a href="#letter-G">G</a>
+          <a href="#letter-H">H</a>
+          <a href="#letter-L">L</a>
+          <a href="#letter-M">M</a>
+          <a href="#letter-P">P</a>
+          <a href="#letter-R">R</a>
+          <a href="#letter-S">S</a>
+          <a href="#letter-T">T</a>
+          <a href="#letter-V">V</a>
+      </nav>
+      <p class="search-meta" data-count></p>
+      <div data-empty class="zero-state" hidden>No terms match that search or filter.</div>
+      <h2 class="group-label" id="letter-A">A</h2>
+      <article class="glossary-entry" id="agentic-workflows" data-item data-category="agentic" data-search="Agentic Workflows Agentic Systems An agentic workflow is a repeatable process in which an AI system can plan, use tools, and move a task forward under rules a human has set. Unlike a one-off chatbot answer, it has a goal, inputs, checkpoints, and an owner who is accountable for the result. If you cannot name the goal, the human checkpoint, and the data the system may touch, you have a demo, not an agentic workflow.">
+        <p class="eyebrow">Agentic Systems</p>
         <h2>Agentic Workflows</h2>
         <p>An agentic workflow is a repeatable process in which an AI system can plan, use tools, and move a task forward under rules a human has set. Unlike a one-off chatbot answer, it has a goal, inputs, checkpoints, and an owner who is accountable for the result.</p>
         <div class="takeaway">
-          <strong>Practical takeaway</strong>
+          <strong>Why it matters</strong>
           <p>If you cannot name the goal, the human checkpoint, and the data the system may touch, you have a demo, not an agentic workflow.</p>
         </div>
-        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&amp;utm_medium=glossary&amp;utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+        <p class='mini-cta'>See also: <a href="#ai-agent">AI Agent</a> · <a href="#human-in-the-loop">Human-in-the-Loop</a> · <a href="#ai-orchestration">AI Orchestration</a> · <a href="/">Starter Kit</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
       </article>
-      <article class="glossary-entry" id="vibe-coding">
-        <h2>Vibe Coding</h2>
-        <p>Vibe coding is the practice of building software by describing intent to an AI coding assistant and steering the result, rather than writing every line by hand. It can speed up prototypes, but the human still has to review architecture, security, and whether the code actually solves the problem.</p>
+      <article class="glossary-entry" id="ai-agent" data-item data-category="agentic" data-search="AI Agent Agentic Systems An AI agent is a system that can decide on next steps and call tools or APIs in order to pursue a goal, rather than only returning a single reply. The quality of the agent depends as much on the tools, permissions, and review loop around it as on the model itself. Treat “agent” as a job description with boundaries, not as a synonym for a chatbot with a friendlier name.">
+        <p class="eyebrow">Agentic Systems</p>
+        <h2>AI Agent</h2>
+        <p>An AI agent is a system that can decide on next steps and call tools or APIs in order to pursue a goal, rather than only returning a single reply. The quality of the agent depends as much on the tools, permissions, and review loop around it as on the model itself.</p>
         <div class="takeaway">
-          <strong>Practical takeaway</strong>
-          <p>Use it to get to a working draft faster, then apply the same review standard you would apply to a junior engineer’s pull request.</p>
+          <strong>Why it matters</strong>
+          <p>Treat “agent” as a job description with boundaries, not as a synonym for a chatbot with a friendlier name.</p>
         </div>
-        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&amp;utm_medium=glossary&amp;utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+        <p class='mini-cta'>See also: <a href="#agentic-workflows">Agentic Workflows</a> · <a href="#tool-use">Tool Use / Function Calling</a> · <a href="#autonomous-agents">Autonomous Agents</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
       </article>
-      <article class="glossary-entry" id="answer-engine-optimization-aeo">
-        <h2>Answer Engine Optimization (AEO)</h2>
-        <p>Answer engine optimization is the work of making a page easy for AI assistants and answer engines to understand, quote, and cite. It favors clear definitions, structured markup, and pages that can stand alone as an answer, in addition to ranking in traditional search.</p>
+      <article class="glossary-entry" id="ai-governance" data-item data-category="business" data-search="AI Governance Business &amp; Fractional CTO Strategy AI governance is the set of policies, owners, and reviews that decide how a company may use AI — including data rules, approval paths, and what happens after an incident. It should be light enough to follow and specific enough to enforce. Name an owner, write the two or three rules that actually matter, and review them when a new tool is added. A long policy no one uses is not governance.">
+        <p class="eyebrow">Business &amp; Fractional CTO Strategy</p>
+        <h2>AI Governance</h2>
+        <p>AI governance is the set of policies, owners, and reviews that decide how a company may use AI — including data rules, approval paths, and what happens after an incident. It should be light enough to follow and specific enough to enforce.</p>
         <div class="takeaway">
-          <strong>Practical takeaway</strong>
-          <p>Write the answer first, keep facts tight and current, and use schema and supporting files such as llms.txt so machines can find the same explanation a person would.</p>
+          <strong>Why it matters</strong>
+          <p>Name an owner, write the two or three rules that actually matter, and review them when a new tool is added. A long policy no one uses is not governance.</p>
         </div>
-        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&amp;utm_medium=glossary&amp;utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+        <p class='mini-cta'>See also: <a href="#shadow-ai">Shadow AI</a> · <a href="#human-in-the-loop">Human-in-the-Loop</a> · <a href="#guardrails">Guardrails</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
       </article>
-      <article class="glossary-entry" id="model-context-protocol-mcp">
-        <h2>Model Context Protocol (MCP)</h2>
-        <p>The Model Context Protocol is an open standard for connecting AI applications to tools and data sources through a shared interface. It reduces the need for a custom integration every time a team adds a model, an assistant, or a business system.</p>
+      <article class="glossary-entry" id="ai-operating-cadence" data-item data-category="business" data-search="AI Operating Cadence Business &amp; Fractional CTO Strategy An AI operating cadence is a regular rhythm for reviewing what AI systems are doing: weekly operator briefs, eval reruns, and a short look at new tools or incidents. It turns AI from a one-time project into an ongoing practice. A 30-minute weekly review beats a quarterly scramble. Use the daily roundups for awareness, and the checklist for whether you are ready to adopt anything new.">
+        <p class="eyebrow">Business &amp; Fractional CTO Strategy</p>
+        <h2>AI Operating Cadence</h2>
+        <p>An AI operating cadence is a regular rhythm for reviewing what AI systems are doing: weekly operator briefs, eval reruns, and a short look at new tools or incidents. It turns AI from a one-time project into an ongoing practice.</p>
         <div class="takeaway">
-          <strong>Practical takeaway</strong>
-          <p>Treat MCP as plumbing: it is useful when you want an assistant to use approved tools under control, not as a strategy on its own.</p>
+          <strong>Why it matters</strong>
+          <p>A 30-minute weekly review beats a quarterly scramble. Use the daily roundups for awareness, and the checklist for whether you are ready to adopt anything new.</p>
         </div>
-        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&amp;utm_medium=glossary&amp;utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+        <p class='mini-cta'>See also: <a href="#evals">Evals / Evaluation Harness</a> · <a href="#agentic-workflows">Agentic Workflows</a> · <a href="#ai-governance">AI Governance</a> · <a href="/daily/">Daily roundups</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
       </article>
-      <article class="glossary-entry" id="fractional-cto-for-ai-adoption">
-        <h2>Fractional CTO for AI Adoption</h2>
-        <p>A fractional CTO for AI adoption is a senior technical leader who works with a company part-time to decide what to build, buy, or skip as it introduces AI. The role is about judgment, architecture, and risk, not about running one-off prompt workshops.</p>
+      <article class="glossary-entry" id="ai-orchestration" data-item data-category="engineering" data-search="AI Orchestration AI Engineering &amp; Protocols AI orchestration is the layer that sequences prompts, tools, retrieval, and human steps into a reliable workflow. It can be a simple script or a more formal graph, but someone still has to define the path and the failure cases. Start with a visible checklist of steps. Orchestration tools help once the path is clear, not before.">
+        <p class="eyebrow">AI Engineering &amp; Protocols</p>
+        <h2>AI Orchestration</h2>
+        <p>AI orchestration is the layer that sequences prompts, tools, retrieval, and human steps into a reliable workflow. It can be a simple script or a more formal graph, but someone still has to define the path and the failure cases.</p>
         <div class="takeaway">
-          <strong>Practical takeaway</strong>
-          <p>This is a fit when AI experiments are spreading without an owner, a data policy, or a roadmap, and a full-time CTO is not yet the right hire.</p>
+          <strong>Why it matters</strong>
+          <p>Start with a visible checklist of steps. Orchestration tools help once the path is clear, not before.</p>
         </div>
-        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&amp;utm_medium=glossary&amp;utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+        <p class='mini-cta'>See also: <a href="#agentic-workflows">Agentic Workflows</a> · <a href="#mcp">Model Context Protocol (MCP)</a> · <a href="#multi-agent-system">Multi-Agent System</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
       </article>
-      <article class="glossary-entry" id="ai-readiness-audit">
+      <article class="glossary-entry" id="ai-readiness-audit" data-item data-category="business" data-search="AI Readiness Audit Business &amp; Fractional CTO Strategy An AI readiness audit is a structured review of whether a company can adopt AI on a real process without creating hidden risk. It looks at the workflow, the data, the tools, the review loop, and the team’s ability to supervise the output. The useful output is not a score for its own sake. It is a short list of what is ready to pilot, what should wait, and what has to be fixed first.">
+        <p class="eyebrow">Business &amp; Fractional CTO Strategy</p>
         <h2>AI Readiness Audit</h2>
         <p>An AI readiness audit is a structured review of whether a company can adopt AI on a real process without creating hidden risk. It looks at the workflow, the data, the tools, the review loop, and the team’s ability to supervise the output.</p>
         <div class="takeaway">
-          <strong>Practical takeaway</strong>
+          <strong>Why it matters</strong>
           <p>The useful output is not a score for its own sake. It is a short list of what is ready to pilot, what should wait, and what has to be fixed first.</p>
         </div>
-        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&amp;utm_medium=glossary&amp;utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+        <p class='mini-cta'>See also: <a href="#fractional-cto">Fractional CTO for AI Adoption</a> · <a href="#shadow-ai">Shadow AI</a> · <a href="#evals">Evals / Evaluation Harness</a> · <a href="/">Starter Kit checklist</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <article class="glossary-entry" id="aeo" data-item data-category="search" data-search="Answer Engine Optimization (AEO) Search &amp; AEO Answer engine optimization is the work of making a page easy for AI assistants and answer engines to understand, quote, and cite. It favors clear definitions, structured markup, and pages that can stand alone as an answer, in addition to ranking in traditional search. Write the answer first, keep facts tight and current, and use schema and supporting files such as llms.txt so machines can find the same explanation a person would.">
+        <p class="eyebrow">Search &amp; AEO</p>
+        <h2>Answer Engine Optimization (AEO)</h2>
+        <p>Answer engine optimization is the work of making a page easy for AI assistants and answer engines to understand, quote, and cite. It favors clear definitions, structured markup, and pages that can stand alone as an answer, in addition to ranking in traditional search.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Write the answer first, keep facts tight and current, and use schema and supporting files such as llms.txt so machines can find the same explanation a person would.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#json-ld">Structured Data / JSON-LD</a> · <a href="#llms-txt">llms.txt</a> · <a href="#canonical-url">Canonical URL</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <article class="glossary-entry" id="autonomous-agents" data-item data-category="agentic" data-search="Autonomous Agents Agentic Systems An autonomous agent is designed to keep going for multiple steps without a person prompting each one. Autonomy is a spectrum: more independence can save time, and it can also let a bad action travel farther before anyone notices. Grant autonomy only after the workflow, permissions, and stop conditions are written down. Start with short runs and a human review.">
+        <p class="eyebrow">Agentic Systems</p>
+        <h2>Autonomous Agents</h2>
+        <p>An autonomous agent is designed to keep going for multiple steps without a person prompting each one. Autonomy is a spectrum: more independence can save time, and it can also let a bad action travel farther before anyone notices.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Grant autonomy only after the workflow, permissions, and stop conditions are written down. Start with short runs and a human review.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#ai-agent">AI Agent</a> · <a href="#human-in-the-loop">Human-in-the-Loop</a> · <a href="#ai-governance">AI Governance</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <h2 class="group-label" id="letter-B">B</h2>
+      <article class="glossary-entry" id="build-vs-buy" data-item data-category="business" data-search="Build vs. Buy for AI Business &amp; Fractional CTO Strategy Build vs. buy for AI is the decision to create a capability in-house, purchase a product, or wait. The right call depends on how unique the workflow is, where the data must live, and whether you can staff the maintenance, not on how impressive a demo looks. Write the job, the constraints, and the switching costs first. Then look at the directory for what already exists, and only then decide to build.">
+        <p class="eyebrow">Business &amp; Fractional CTO Strategy</p>
+        <h2>Build vs. Buy for AI</h2>
+        <p>Build vs. buy for AI is the decision to create a capability in-house, purchase a product, or wait. The right call depends on how unique the workflow is, where the data must live, and whether you can staff the maintenance, not on how impressive a demo looks.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Write the job, the constraints, and the switching costs first. Then look at the directory for what already exists, and only then decide to build.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#fractional-cto">Fractional CTO for AI Adoption</a> · <a href="#ai-readiness-audit">AI Readiness Audit</a> · <a href="/directory/">Tools directory</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <h2 class="group-label" id="letter-C">C</h2>
+      <article class="glossary-entry" id="canonical-url" data-item data-category="search" data-search="Canonical URL Search &amp; AEO A canonical URL is the preferred address for a piece of content, used to tell search engines which page to treat as the original when the same work could appear at more than one path. It is set in page metadata and should match the page you actually want indexed. Give every durable page one stable address. Daily roundups and glossary terms are much more useful when they do not compete with copies of themselves.">
+        <p class="eyebrow">Search &amp; AEO</p>
+        <h2>Canonical URL</h2>
+        <p>A canonical URL is the preferred address for a piece of content, used to tell search engines which page to treat as the original when the same work could appear at more than one path. It is set in page metadata and should match the page you actually want indexed.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Give every durable page one stable address. Daily roundups and glossary terms are much more useful when they do not compete with copies of themselves.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#aeo">Answer Engine Optimization (AEO)</a> · <a href="#json-ld">Structured Data / JSON-LD</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <article class="glossary-entry" id="context-window" data-item data-category="llms" data-search="Context Window LLMs &amp; Models The context window is the amount of text, code, and tool output a model can consider at once. When the window is full, older material is dropped or compressed, which can make the model “forget” earlier instructions. A bigger window is not a filing system. Put durable facts in documents or retrieval, and keep prompts focused on the current task.">
+        <p class="eyebrow">LLMs &amp; Models</p>
+        <h2>Context Window</h2>
+        <p>The context window is the amount of text, code, and tool output a model can consider at once. When the window is full, older material is dropped or compressed, which can make the model “forget” earlier instructions.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>A bigger window is not a filing system. Put durable facts in documents or retrieval, and keep prompts focused on the current task.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#rag">Retrieval-Augmented Generation (RAG)</a> · <a href="#prompt-engineering">Prompt Engineering</a> · <a href="#large-language-model">Large Language Model (LLM)</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <h2 class="group-label" id="letter-E">E</h2>
+      <article class="glossary-entry" id="evals" data-item data-category="engineering" data-search="Evals / Evaluation Harness AI Engineering &amp; Protocols An eval, or evaluation harness, is a repeatable set of tests that score how well a prompt, agent, or model does on real tasks. It can include exact-match checks, human judgments, or safety tests, and it should be rerun when you change the system. If you cannot rerun a small, honest test set, you are guessing whether a change made the product better.">
+        <p class="eyebrow">AI Engineering &amp; Protocols</p>
+        <h2>Evals / Evaluation Harness</h2>
+        <p>An eval, or evaluation harness, is a repeatable set of tests that score how well a prompt, agent, or model does on real tasks. It can include exact-match checks, human judgments, or safety tests, and it should be rerun when you change the system.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>If you cannot rerun a small, honest test set, you are guessing whether a change made the product better.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#guardrails">Guardrails</a> · <a href="#hallucination">Hallucination</a> · <a href="#ai-readiness-audit">AI Readiness Audit</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <h2 class="group-label" id="letter-F">F</h2>
+      <article class="glossary-entry" id="fine-tuning" data-item data-category="llms" data-search="Fine-tuning LLMs &amp; Models Fine-tuning continues training a model on a narrower set of examples so it better matches a style, domain, or task. It is more expensive and less reversible than prompting or retrieval, and it will not fix missing or messy source data by itself. Try a prompt, a tool, or RAG first. Fine-tune when you have a clear task, enough clean examples, and a way to measure improvement.">
+        <p class="eyebrow">LLMs &amp; Models</p>
+        <h2>Fine-tuning</h2>
+        <p>Fine-tuning continues training a model on a narrower set of examples so it better matches a style, domain, or task. It is more expensive and less reversible than prompting or retrieval, and it will not fix missing or messy source data by itself.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Try a prompt, a tool, or RAG first. Fine-tune when you have a clear task, enough clean examples, and a way to measure improvement.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#evals">Evals / Evaluation Harness</a> · <a href="#rag">Retrieval-Augmented Generation (RAG)</a> · <a href="#large-language-model">Large Language Model (LLM)</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <article class="glossary-entry" id="fractional-cto" data-item data-category="business" data-search="Fractional CTO for AI Adoption Business &amp; Fractional CTO Strategy A fractional CTO for AI adoption is a senior technical leader who works with a company part-time to decide what to build, buy, or skip as it introduces AI. The role is about judgment, architecture, and risk, not about running one-off prompt workshops. This is a fit when AI experiments are spreading without an owner, a data policy, or a roadmap, and a full-time CTO is not yet the right hire.">
+        <p class="eyebrow">Business &amp; Fractional CTO Strategy</p>
+        <h2>Fractional CTO for AI Adoption</h2>
+        <p>A fractional CTO for AI adoption is a senior technical leader who works with a company part-time to decide what to build, buy, or skip as it introduces AI. The role is about judgment, architecture, and risk, not about running one-off prompt workshops.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>This is a fit when AI experiments are spreading without an owner, a data policy, or a roadmap, and a full-time CTO is not yet the right hire.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#ai-readiness-audit">AI Readiness Audit</a> · <a href="#ai-governance">AI Governance</a> · <a href="#build-vs-buy">Build vs. Buy for AI</a> · <a href="https://services.ycoproductions.com">YCO services</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <h2 class="group-label" id="letter-G">G</h2>
+      <article class="glossary-entry" id="guardrails" data-item data-category="engineering" data-search="Guardrails AI Engineering &amp; Protocols Guardrails are the rules and technical checks that limit what an AI system may say or do — from blocking secrets in prompts to requiring approval before a write action. They complement, but do not replace, a named human owner. Write the policy first (what must never happen), then implement the check. A filter without an owner is not governance.">
+        <p class="eyebrow">AI Engineering &amp; Protocols</p>
+        <h2>Guardrails</h2>
+        <p>Guardrails are the rules and technical checks that limit what an AI system may say or do — from blocking secrets in prompts to requiring approval before a write action. They complement, but do not replace, a named human owner.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Write the policy first (what must never happen), then implement the check. A filter without an owner is not governance.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#human-in-the-loop">Human-in-the-Loop</a> · <a href="#ai-governance">AI Governance</a> · <a href="#tool-use">Tool Use / Function Calling</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <h2 class="group-label" id="letter-H">H</h2>
+      <article class="glossary-entry" id="hallucination" data-item data-category="llms" data-search="Hallucination LLMs &amp; Models In this context, a hallucination is a confident model output that is not supported by the source material or by the real world — a fake citation, an invented API, or a date that never happened. It is a predictable failure mode, not a rare glitch. Require sources, block invented numbers, and have a human check anything that will be published, billed, or shipped.">
+        <p class="eyebrow">LLMs &amp; Models</p>
+        <h2>Hallucination</h2>
+        <p>In this context, a hallucination is a confident model output that is not supported by the source material or by the real world — a fake citation, an invented API, or a date that never happened. It is a predictable failure mode, not a rare glitch.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Require sources, block invented numbers, and have a human check anything that will be published, billed, or shipped.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#rag">Retrieval-Augmented Generation (RAG)</a> · <a href="#evals">Evals / Evaluation Harness</a> · <a href="#human-in-the-loop">Human-in-the-Loop</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <article class="glossary-entry" id="human-in-the-loop" data-item data-category="agentic" data-search="Human-in-the-Loop Agentic Systems Human-in-the-loop means a person must approve, correct, or stop work at defined checkpoints before the result is final. It is a control in the workflow, not a vague promise that “someone is watching.” Put the human where a mistake is expensive: customer messages, payments, code merges, and anything that changes production data.">
+        <p class="eyebrow">Agentic Systems</p>
+        <h2>Human-in-the-Loop</h2>
+        <p>Human-in-the-loop means a person must approve, correct, or stop work at defined checkpoints before the result is final. It is a control in the workflow, not a vague promise that “someone is watching.”</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Put the human where a mistake is expensive: customer messages, payments, code merges, and anything that changes production data.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#guardrails">Guardrails</a> · <a href="#agentic-workflows">Agentic Workflows</a> · <a href="#ai-governance">AI Governance</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <h2 class="group-label" id="letter-L">L</h2>
+      <article class="glossary-entry" id="large-language-model" data-item data-category="llms" data-search="Large Language Model (LLM) LLMs &amp; Models A large language model is a machine-learning model trained on large amounts of text so it can predict and generate language, code, and other sequences. It does not automatically know your business, and it does not guarantee that a statement is true. Pick a model for the job and the risk, then wrap it in retrieval, tools, and review. The model is only one layer of a working system.">
+        <p class="eyebrow">LLMs &amp; Models</p>
+        <h2>Large Language Model (LLM)</h2>
+        <p>A large language model is a machine-learning model trained on large amounts of text so it can predict and generate language, code, and other sequences. It does not automatically know your business, and it does not guarantee that a statement is true.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Pick a model for the job and the risk, then wrap it in retrieval, tools, and review. The model is only one layer of a working system.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#context-window">Context Window</a> · <a href="#hallucination">Hallucination</a> · <a href="#reasoning-models">Reasoning Models</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <article class="glossary-entry" id="llms-txt" data-item data-category="search" data-search="llms.txt Search &amp; AEO llms.txt is a plain-text file, usually at the site root, that summarizes a site for language models and points them to the most useful pages. It is a courtesy map, similar in spirit to robots.txt, not a ranking switch. Keep it short, honest, and limited to the host it lives on. Point to real pages you are willing to have quoted.">
+        <p class="eyebrow">Search &amp; AEO</p>
+        <h2>llms.txt</h2>
+        <p>llms.txt is a plain-text file, usually at the site root, that summarizes a site for language models and points them to the most useful pages. It is a courtesy map, similar in spirit to robots.txt, not a ranking switch.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Keep it short, honest, and limited to the host it lives on. Point to real pages you are willing to have quoted.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#aeo">Answer Engine Optimization (AEO)</a> · <a href="#canonical-url">Canonical URL</a> · <a href="/llms.txt">This site’s llms.txt</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <h2 class="group-label" id="letter-M">M</h2>
+      <article class="glossary-entry" id="mcp" data-item data-category="engineering" data-search="Model Context Protocol (MCP) AI Engineering &amp; Protocols The Model Context Protocol is an open standard for connecting AI applications to tools and data sources through a shared interface. It reduces the need for a custom integration every time a team adds a model, an assistant, or a business system. Treat MCP as plumbing: it is useful when you want an assistant to use approved tools under control, not as a strategy on its own.">
+        <p class="eyebrow">AI Engineering &amp; Protocols</p>
+        <h2>Model Context Protocol (MCP)</h2>
+        <p>The Model Context Protocol is an open standard for connecting AI applications to tools and data sources through a shared interface. It reduces the need for a custom integration every time a team adds a model, an assistant, or a business system.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Treat MCP as plumbing: it is useful when you want an assistant to use approved tools under control, not as a strategy on its own.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#tool-use">Tool Use / Function Calling</a> · <a href="#ai-orchestration">AI Orchestration</a> · <a href="#guardrails">Guardrails</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <article class="glossary-entry" id="multi-agent-system" data-item data-category="agentic" data-search="Multi-Agent System Agentic Systems A multi-agent system splits work across more than one AI agent, each with a role such as researcher, implementer, or reviewer. Coordination and handoffs become part of the design, which can help — or can multiply errors if no one owns the final result. Add a second agent only when a role is truly distinct. A reviewer agent is useful; a crowd of unsupervised peers is not a process.">
+        <p class="eyebrow">Agentic Systems</p>
+        <h2>Multi-Agent System</h2>
+        <p>A multi-agent system splits work across more than one AI agent, each with a role such as researcher, implementer, or reviewer. Coordination and handoffs become part of the design, which can help — or can multiply errors if no one owns the final result.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Add a second agent only when a role is truly distinct. A reviewer agent is useful; a crowd of unsupervised peers is not a process.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#ai-agent">AI Agent</a> · <a href="#human-in-the-loop">Human-in-the-Loop</a> · <a href="#ai-orchestration">AI Orchestration</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <h2 class="group-label" id="letter-P">P</h2>
+      <article class="glossary-entry" id="prompt-engineering" data-item data-category="llms" data-search="Prompt Engineering LLMs &amp; Models Prompt engineering is the craft of giving a model clear goals, constraints, examples, and output formats so it does a specific job more reliably. It is most useful when it is written down and tested, not improvised in a one-off chat. A good prompt is an operating instruction. Keep a short library for repeated work, and change it only when an eval shows the change helps.">
+        <p class="eyebrow">LLMs &amp; Models</p>
+        <h2>Prompt Engineering</h2>
+        <p>Prompt engineering is the craft of giving a model clear goals, constraints, examples, and output formats so it does a specific job more reliably. It is most useful when it is written down and tested, not improvised in a one-off chat.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>A good prompt is an operating instruction. Keep a short library for repeated work, and change it only when an eval shows the change helps.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#evals">Evals / Evaluation Harness</a> · <a href="#agentic-workflows">Agentic Workflows</a> · <a href="/">Starter Kit</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <h2 class="group-label" id="letter-R">R</h2>
+      <article class="glossary-entry" id="reasoning-models" data-item data-category="llms" data-search="Reasoning Models LLMs &amp; Models Reasoning models are trained or configured to spend more compute on intermediate steps before answering, which can help on multi-step problems. They still need tools, data, and review, and they can still be wrong — just more verbosely. Use them when the task has clear checkable steps. Do not assume a longer chain of thought is the same thing as a verified result.">
+        <p class="eyebrow">LLMs &amp; Models</p>
+        <h2>Reasoning Models</h2>
+        <p>Reasoning models are trained or configured to spend more compute on intermediate steps before answering, which can help on multi-step problems. They still need tools, data, and review, and they can still be wrong — just more verbosely.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Use them when the task has clear checkable steps. Do not assume a longer chain of thought is the same thing as a verified result.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#evals">Evals / Evaluation Harness</a> · <a href="#agentic-workflows">Agentic Workflows</a> · <a href="#large-language-model">Large Language Model (LLM)</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <article class="glossary-entry" id="rag" data-item data-category="llms" data-search="Retrieval-Augmented Generation (RAG) LLMs &amp; Models Retrieval-augmented generation fetches relevant documents or records and passes them to the model before it answers. The aim is to ground the response in sources you control, rather than relying only on what the model memorized in training. RAG is only as good as the sources you retrieve and the way you cite them. If the index is stale or messy, the answers will be too.">
+        <p class="eyebrow">LLMs &amp; Models</p>
+        <h2>Retrieval-Augmented Generation (RAG)</h2>
+        <p>Retrieval-augmented generation fetches relevant documents or records and passes them to the model before it answers. The aim is to ground the response in sources you control, rather than relying only on what the model memorized in training.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>RAG is only as good as the sources you retrieve and the way you cite them. If the index is stale or messy, the answers will be too.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#vector-database">Vector Database</a> · <a href="#hallucination">Hallucination</a> · <a href="#context-window">Context Window</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <h2 class="group-label" id="letter-S">S</h2>
+      <article class="glossary-entry" id="shadow-ai" data-item data-category="business" data-search="Shadow AI Business &amp; Fractional CTO Strategy Shadow AI is the unsanctioned use of AI tools by employees, often because official options are missing, slow, or unclear. It can uncover real demand, and it can also leak data or create inconsistent customer answers. Do not only ban it. Offer an approved path for the jobs people are already trying to do, with a clear rule about what data may never be pasted.">
+        <p class="eyebrow">Business &amp; Fractional CTO Strategy</p>
+        <h2>Shadow AI</h2>
+        <p>Shadow AI is the unsanctioned use of AI tools by employees, often because official options are missing, slow, or unclear. It can uncover real demand, and it can also leak data or create inconsistent customer answers.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Do not only ban it. Offer an approved path for the jobs people are already trying to do, with a clear rule about what data may never be pasted.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#ai-governance">AI Governance</a> · <a href="#ai-readiness-audit">AI Readiness Audit</a> · <a href="#guardrails">Guardrails</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <article class="glossary-entry" id="json-ld" data-item data-category="search" data-search="Structured Data / JSON-LD Search &amp; AEO JSON-LD is a way to add machine-readable structured data to a page, describing things like an organization, a person, a FAQ, or a defined term. Search engines and some answer engines use it as a hint, not as a guarantee of ranking. Markup should match the visible content. A FAQ schema with questions the page does not actually ask is noise, not AEO.">
+        <p class="eyebrow">Search &amp; AEO</p>
+        <h2>Structured Data / JSON-LD</h2>
+        <p>JSON-LD is a way to add machine-readable structured data to a page, describing things like an organization, a person, a FAQ, or a defined term. Search engines and some answer engines use it as a hint, not as a guarantee of ranking.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Markup should match the visible content. A FAQ schema with questions the page does not actually ask is noise, not AEO.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#aeo">Answer Engine Optimization (AEO)</a> · <a href="#canonical-url">Canonical URL</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <h2 class="group-label" id="letter-T">T</h2>
+      <article class="glossary-entry" id="tool-use" data-item data-category="agentic" data-search="Tool Use / Function Calling Agentic Systems Tool use, sometimes called function calling, is how a model asks to run a specific action — search, query a database, open a ticket — instead of only writing text. The tool’s result is then fed back so the model can continue the task. Give an agent the smallest set of tools that can finish the job, and log every call. Open-ended tool access is a security decision, not a feature.">
+        <p class="eyebrow">Agentic Systems</p>
+        <h2>Tool Use / Function Calling</h2>
+        <p>Tool use, sometimes called function calling, is how a model asks to run a specific action — search, query a database, open a ticket — instead of only writing text. The tool’s result is then fed back so the model can continue the task.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Give an agent the smallest set of tools that can finish the job, and log every call. Open-ended tool access is a security decision, not a feature.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#mcp">Model Context Protocol (MCP)</a> · <a href="#ai-agent">AI Agent</a> · <a href="#guardrails">Guardrails</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <h2 class="group-label" id="letter-V">V</h2>
+      <article class="glossary-entry" id="vector-database" data-item data-category="engineering" data-search="Vector Database AI Engineering &amp; Protocols A vector database stores embeddings — numerical representations of text, images, or other data — so a system can retrieve items by meaning rather than by exact keywords. It is a common building block for RAG and semantic search. A vector store is an index, not a source of truth. Keep the original documents, and watch for stale or poorly chunked content.">
+        <p class="eyebrow">AI Engineering &amp; Protocols</p>
+        <h2>Vector Database</h2>
+        <p>A vector database stores embeddings — numerical representations of text, images, or other data — so a system can retrieve items by meaning rather than by exact keywords. It is a common building block for RAG and semantic search.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>A vector store is an index, not a source of truth. Keep the original documents, and watch for stale or poorly chunked content.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#rag">Retrieval-Augmented Generation (RAG)</a> · <a href="#context-window">Context Window</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
+      </article>
+      <article class="glossary-entry" id="vibe-coding" data-item data-category="engineering" data-search="Vibe Coding AI Engineering &amp; Protocols Vibe coding is the practice of building software by describing intent to an AI coding assistant and steering the result, rather than writing every line by hand. It can speed up prototypes, but the human still has to review architecture, security, and whether the code actually solves the problem. Use it to get to a working draft faster, then apply the same review standard you would apply to a junior engineer’s pull request.">
+        <p class="eyebrow">AI Engineering &amp; Protocols</p>
+        <h2>Vibe Coding</h2>
+        <p>Vibe coding is the practice of building software by describing intent to an AI coding assistant and steering the result, rather than writing every line by hand. It can speed up prototypes, but the human still has to review architecture, security, and whether the code actually solves the problem.</p>
+        <div class="takeaway">
+          <strong>Why it matters</strong>
+          <p>Use it to get to a working draft faster, then apply the same review standard you would apply to a junior engineer’s pull request.</p>
+        </div>
+        <p class='mini-cta'>See also: <a href="#evals">Evals / Evaluation Harness</a> · <a href="#guardrails">Guardrails</a> · <a href="#agentic-workflows">Agentic Workflows</a> · <a href="/directory/?cat=github">GitHub directory</a></p>
+        <p class="mini-cta">Go deeper in <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=glossary&utm_campaign=aeo">Yaro on AI and Tech Trends</a>.</p>
       </article>
       <section class="cta" aria-labelledby="glossary-subscribe">
         <h2 id="glossary-subscribe">Read the field notes each week</h2>
         <p>The glossary is the reference. The newsletter is where these ideas show up in real founder and operator work, three times a week.</p>
-        <a class="btn" href="https://ycoproductions.com/subscribe?utm_source=tools&amp;utm_medium=glossary&amp;utm_campaign=aeo">Subscribe to Yaro on AI and Tech Trends</a>
+        <div class="btn-row">
+          <a class="btn" href="https://ycoproductions.com/subscribe?utm_source=tools&amp;utm_medium=glossary&amp;utm_campaign=aeo">Subscribe to Yaro on AI and Tech Trends</a>
+        </div>
       </section>
-
       <section class="faq" aria-labelledby="glossary-faq">
         <h2 id="glossary-faq">Frequently asked questions</h2>
         <details>
@@ -223,7 +737,7 @@
         </details>
         <details>
           <summary>What happens in an AI readiness audit?</summary>
-          <p>An AI readiness audit reviews one or more business processes, the data and tools behind them, the risks, and the team's ability to supervise AI output. The result should be a clear picture of what is ready to automate, what should wait, and what would have to change first.</p>
+          <p>An AI readiness audit reviews one or more business processes, the data and tools behind them, the risks, and the team&#x27;s ability to supervise AI output. The result should be a clear picture of what is ready to automate, what should wait, and what would have to change first.</p>
         </details>
       </section>
     </main>
@@ -231,11 +745,13 @@
     <footer class="site-footer">
       <div class="wrap footer-wrap">
         <p><strong>Yaro on AI and Tech Trends</strong> is written by Yaro Celis of <a href="https://ycoproductions.com">YCO Productions</a>.</p>
-        <p>Subscribe at <a href="https://ycoproductions.com/subscribe?utm_source=tools&amp;utm_medium=footer&amp;utm_campaign=starter-kit">ycoproductions.com/subscribe</a>. For consulting and fractional CTO work, visit <a href="https://services.ycoproductions.com">services.ycoproductions.com</a> or write <a href="mailto:scale@ycoproductions.com">scale@ycoproductions.com</a>.</p>
+        <p>Subscribe at <a href="https://ycoproductions.com/subscribe?utm_source=tools&utm_medium=lead-magnet&utm_campaign=starter-kit">ycoproductions.com/subscribe</a>. For consulting and fractional CTO work, visit <a href="https://services.ycoproductions.com">services.ycoproductions.com</a> or write <a href="mailto:scale@ycoproductions.com">scale@ycoproductions.com</a>.</p>
         <nav aria-label="Footer">
           <a href="/">Starter Kit</a>
-          <a href="/partners/">Partner Media Kit</a>
-          <a href="/glossary/">AI Glossary</a>
+          <a href="/directory/">Directory</a>
+          <a href="/daily/">Daily Roundups</a>
+          <a href="/glossary/">Glossary</a>
+          <a href="/partners/">Partners</a>
           <a href="https://ycoproductions.com">Newsletter</a>
           <a href="https://services.ycoproductions.com">Services</a>
         </nav>
