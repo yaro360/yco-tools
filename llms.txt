@@ -10,7 +10,7 @@
 
 ## Directory
 
-- [AI Tools & GitHub Directory](https://tools.ycoproductions.com/directory/): 1192 unique curated items (490 from daily social roundups, plus the YCO AI Tools catalog), covering GitHub repositories, AI tools and apps, Product Hunt launches, research papers, and X / tech highlights. Every external URL comes from those sources.
+- [AI Tools & GitHub Directory](https://tools.ycoproductions.com/directory/): 1199 unique curated items (497 from daily social roundups, plus the YCO AI Tools catalog), covering GitHub repositories, AI tools and apps, Product Hunt launches, research papers, and X / tech highlights. Every external URL comes from those sources.
 
 ## Daily Archive
 

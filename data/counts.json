@@ -1,14 +1,14 @@
 {
-  "directory_total": 1192,
-  "daily_unique": 490,
-  "daily_mentions": 569,
+  "directory_total": 1199,
+  "daily_unique": 497,
+  "daily_mentions": 577,
   "aitools": 850,
   "by_category": {
     "product-hunt": 140,
     "github": 66,
     "x-highlights": 151,
-    "research": 70,
-    "tools-apps": 765
+    "research": 73,
+    "tools-apps": 769
   },
   "first_day": "2026-10-31",
   "last_day": "2026-12-01",
