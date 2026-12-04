@@ -10,13 +10,14 @@
 
 ## Directory
 
-- [AI Tools & GitHub Directory](https://tools.ycoproductions.com/directory/): 1222 unique curated items (520 from daily social roundups, plus the YCO AI Tools catalog), covering GitHub repositories, AI tools and apps, Product Hunt launches, research papers, and X / tech highlights. Every external URL comes from those sources.
+- [AI Tools & GitHub Directory](https://tools.ycoproductions.com/directory/): 1244 unique curated items (542 from daily social roundups, plus the YCO AI Tools catalog), covering GitHub repositories, AI tools and apps, Product Hunt launches, research papers, and X / tech highlights. Every external URL comes from those sources.
 
 ## Daily Archive
 
-30 dated roundup pages, Oct 31, 2026 through Dec 2, 2026:
+31 dated roundup pages, Oct 31, 2026 through Dec 3, 2026:
 
 - [Daily roundups index](https://tools.ycoproductions.com/daily/)
+- [Dec 3, 2026](https://tools.ycoproductions.com/daily/2026-12-03/)
 - [Dec 2, 2026](https://tools.ycoproductions.com/daily/2026-12-02/)
 - [Dec 1, 2026](https://tools.ycoproductions.com/daily/2026-12-01/)
 - [Nov 30, 2026](https://tools.ycoproductions.com/daily/2026-11-30/)
