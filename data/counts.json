@@ -1,18 +1,18 @@
 {
-  "directory_total": 1244,
-  "daily_unique": 542,
-  "daily_mentions": 639,
+  "directory_total": 1270,
+  "daily_unique": 568,
+  "daily_mentions": 671,
   "aitools": 850,
   "by_category": {
-    "product-hunt": 150,
-    "github": 67,
-    "x-highlights": 169,
-    "research": 81,
-    "tools-apps": 777
+    "product-hunt": 155,
+    "github": 70,
+    "x-highlights": 178,
+    "research": 86,
+    "tools-apps": 781
   },
   "first_day": "2026-10-31",
-  "last_day": "2026-12-03",
-  "day_count": 31,
+  "last_day": "2026-12-04",
+  "day_count": 32,
   "glossary_terms": 29,
   "prompts": 14,
   "checklist": 12
